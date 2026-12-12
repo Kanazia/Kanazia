@@ -2,9 +2,7 @@
 
 Je conçois et je construis des logiciels de bout en bout, du besoin à la mise en ligne : applications Windows, SaaS, automatisations avec IA. Je travaille seul, avec des agents de code (Claude Code, Codex) que j'orchestre depuis mon propre cockpit.
 
-*I design and build software end to end, from the need to production: Windows desktop apps, SaaS products and AI automations. I work solo, orchestrating coding agents (Claude Code, Codex) from a cockpit I built myself.*
-
-**Site : [equinox-ai.fr](https://www.equinox-ai.fr)**
+**Site : [equinox-ai.fr](https://www.equinox-ai.fr)** · **[English version below](#english)**
 
 ---
 
@@ -47,3 +45,38 @@ L'IA branchée sur les outils déjà en place dans une TPE ou une PME, pour supp
 ---
 
 `TypeScript` `React` `Next.js` `Tailwind` `Rust` `Tauri` `Node.js` `Python` `Supabase` `PostgreSQL` `n8n` `MCP` `ONNX`
+
+---
+
+<a id="english"></a>
+
+### English
+
+I design and build software end to end, from the need to production: Windows desktop apps, SaaS products and AI automations. I work solo, orchestrating coding agents (Claude Code, Codex) from a cockpit I built myself.
+
+#### My products
+
+**[EquiShot](https://github.com/Kanazia/equishot-windows)** · Windows app, open source code
+The screenshot you never lose. You draw the area on the live screen, annotate in place, and the gallery finds any capture by the text it contains (Windows OCR, on the computer). Retouching runs on small local models (ONNX, DirectML), plus video and GIF recording. Free, no account, no cloud.
+
+**[Rosace](https://www.equinox-ai.fr/rosace)** · Windows app
+The file converter that lives in File Explorer. Drop a file, press Space, and three wheels offer what makes sense for it: convert it (images, audio, video, documents, subtitles, archives), apply a tool to it, or file it away.
+
+**[EquiMail](https://equimail.fr)** · SaaS, live
+A control dashboard on top of Gmail or Outlook: it sorts, cleans and automates the inbox to reach inbox zero, then keep it there. A full demo runs without an account.
+
+**EquiOS** · work cockpit, used daily
+My workstation: second brain, projects, tools, and an agentic harness. You give a goal, an orchestrator proposes a plan, you approve it, and several Claude Code, Codex and opencode sessions work side by side, passing messages through an MCP server.
+
+**Strategic Watch** · automation
+Every week, specialised AI agents scan the public sources of an industry and deliver a sorted, sourced report instead of a list of links. Born from a mission for an HR consultancy, now an Equinox AI offer.
+
+**[Equinox AI](https://www.equinox-ai.fr)** · website and offer
+AI plugged into the tools a small business already uses, to remove repetitive work while people keep the final say.
+
+#### Client work (names kept confidential)
+
+- **B2B platform for training organisations**: you answer questions, it produces the mandatory files (certification, activity registration, risk assessment) and tracks each required document. Live.
+- **Website and member area for a participation network**: public site, member area (signatures, identity checks, portfolio) and admin. Live.
+- **SaaS for complementary-medicine practitioners**: patient records, appointments, pre-consultation forms. In development.
+- **Statistical analysis app for lottery draws**: openly descriptive statistics, no prediction claimed. Live.
